@@ -28,8 +28,8 @@ This project is my first milestone project as part of my journey with Unified Me
 
 ### 📸 Preview
 
-![Screenshot 1: Main interface](images/Screenshot 2025-08-31 at 4.05.49 PM.jpg)
-![Screenshot 2: Search history using Firebase](images/Screenshot 2025-09-01 at 9.54.21 AM.jpg)
+![Screenshot 1: Main interface](images/main-interface.png)
+![Screenshot 2: Search history](images/search-history.png)
 
 ### 🔮 Future Improvements
 
